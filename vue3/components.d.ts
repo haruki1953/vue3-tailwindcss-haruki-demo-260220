@@ -9,6 +9,8 @@ export {}
 declare module 'vue' {
   export interface GlobalComponents {
     ElScrollbar: typeof import('element-plus/es')['ElScrollbar']
+    RiArrowLeftWideFill: typeof import('@remixicon/vue')['RiArrowLeftWideFill']
+    RiArrowRightWideFill: typeof import('@remixicon/vue')['RiArrowRightWideFill']
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
   }
