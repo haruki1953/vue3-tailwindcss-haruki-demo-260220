@@ -9,8 +9,15 @@ export {}
 declare module 'vue' {
   export interface GlobalComponents {
     ElScrollbar: typeof import('element-plus/es')['ElScrollbar']
+    RiAddFill: typeof import('@remixicon/vue')['RiAddFill']
     RiArrowLeftWideFill: typeof import('@remixicon/vue')['RiArrowLeftWideFill']
     RiArrowRightWideFill: typeof import('@remixicon/vue')['RiArrowRightWideFill']
+    RiContractLeftRightLine: typeof import('@remixicon/vue')['RiContractLeftRightLine']
+    RiExpandLeftRightLine: typeof import('@remixicon/vue')['RiExpandLeftRightLine']
+    RiExpandRightLeftLine: typeof import('@remixicon/vue')['RiExpandRightLeftLine']
+    RiSubtractFill: typeof import('@remixicon/vue')['RiSubtractFill']
+    RiZoomInFill: typeof import('@remixicon/vue')['RiZoomInFill']
+    RiZoomOutFill: typeof import('@remixicon/vue')['RiZoomOutFill']
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
   }
