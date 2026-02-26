@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // import { } from '@/components'
-import { ContainerCol2ForChatHome } from '@/components'
+import { ContainerCol2ForChatHome } from './components'
 import { useWindowSize } from '@vueuse/core'
 
 const { width: windowWidth } = useWindowSize()
@@ -67,7 +67,7 @@ const showChatWidthLargerTrueWidthSmallerFalse = computed(() => {
     <div v-else>
       <div
         :class="{
-          'mx-[32px]': showChatWidthLargerTrueWidthSmallerFalse,
+          'mx-[40px]': showChatWidthLargerTrueWidthSmallerFalse,
           'mx-[8px]': !showChatWidthLargerTrueWidthSmallerFalse,
         }"
       >
